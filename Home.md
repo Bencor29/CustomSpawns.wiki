@@ -1,0 +1,1 @@
+Wiki here: https://dev.bukkit.org/projects/customspawns
